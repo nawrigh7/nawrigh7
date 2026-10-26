@@ -1,5 +1,5 @@
 <h1 align="center">Hello, I'm Nick</h1>
-<h3 align="center">A passionate software engineer in Minnesota.</h3>
+<h3 align="center">A passionate software engineer, game developer, and web designer.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nawrigh7&label=Profile%20views&color=0e75b6&style=flat" alt="nawrigh7" /> </p>
 
